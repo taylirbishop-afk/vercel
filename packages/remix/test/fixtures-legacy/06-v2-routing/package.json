@@ -6,14 +6,14 @@
     "build": "remix build"
   },
   "dependencies": {
-    "@remix-run/node": "^1.14.0",
-    "@remix-run/react": "^1.14.0",
+    "@remix-run/node": "^2.17.5",
+    "@remix-run/react": "^2.17.5",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
   "devDependencies": {
-    "@remix-run/dev": "^1.14.0",
-    "@remix-run/serve": "^1.14.0"
+    "@remix-run/dev": "^2.17.5",
+    "@remix-run/serve": "^2.17.5"
   },
   "engines": {
     "node": "18.x"
